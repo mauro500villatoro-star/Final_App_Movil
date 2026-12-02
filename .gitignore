@@ -92,3 +92,11 @@ android/.gradle/
 www/
 dist/
 android/app/build/
+
+# Backend InspectaApp
+backend/node_modules/
+backend/dist/
+backend/uploads/
+backend/.env
+backend/.env.*
+!backend/.env.example
