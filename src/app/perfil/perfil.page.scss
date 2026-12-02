@@ -1,0 +1,127 @@
+﻿:host {
+  display: block;
+}
+
+.profile-content {
+  --background: #f5f4ef;
+  color: #1f2b25;
+}
+
+.profile-heading {
+  margin: 8px 0 22px;
+}
+
+.profile-heading .eyebrow {
+  margin: 0 0 7px;
+  color: #8f432a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.profile-heading h1 {
+  margin: 0;
+  color: #254d3d;
+  font-size: 27px;
+}
+
+.profile-heading p:last-child {
+  color: #4e5d55;
+}
+
+.account-details {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px;
+  margin: 0 0 18px;
+  border: 1px solid #d8dfd9;
+  border-radius: 14px;
+  background: #ecefe9;
+}
+
+.account-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.account-details span {
+  color: #52635a;
+}
+
+.account-details strong {
+  color: #1f2b25;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.profile-form .field {
+  margin: 0 0 14px;
+}
+
+.profile-form ion-item {
+  --background: #fff;
+  --color: #1f2b25;
+  --border-color: #b4c0b8;
+  --highlight-color-focused: #a94727;
+  --highlight-color-invalid: #b42318;
+  --border-radius: 12px;
+  --inner-padding-end: 12px;
+  --min-height: 68px;
+  border: 1px solid #b4c0b8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.profile-form ion-item:focus-within {
+  border-color: #a94727;
+  box-shadow: 0 0 0 1px #a94727;
+}
+
+.profile-form .field-invalid ion-item {
+  border-color: #b42318;
+}
+
+.profile-form ion-input {
+  --background: #fff;
+  --color: #17251e;
+  --placeholder-color: #586a61;
+  --placeholder-opacity: 1;
+}
+
+.profile-form ion-note {
+  display: block;
+  padding: 5px 4px 0;
+  color: #a51f18;
+  font-size: 13px;
+}
+
+.save-button {
+  --background: #254d3d;
+  --background-activated: #193c2e;
+  --border-radius: 12px;
+  height: 50px;
+  margin-top: 20px;
+}
+
+.logout-button {
+  --color: #a32e2a;
+  margin-top: 8px;
+}
+
+.operation-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 42px;
+  margin: 14px 0;
+  color: #254d3d;
+  font-weight: 600;
+}
+
+.operation-status ion-spinner {
+  width: 20px;
+  height: 20px;
+  color: #a94727;
+}

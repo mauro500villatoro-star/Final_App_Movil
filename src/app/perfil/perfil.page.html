@@ -1,0 +1,65 @@
+﻿<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inspecciones"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mi perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="profile-content ion-padding">
+  <section class="profile-heading">
+    <p class="eyebrow">CUENTA DEL INSPECTOR</p>
+    <h1>Mi perfil</h1>
+    <p>Revisa y actualiza tus datos de contacto y asignación.</p>
+  </section>
+
+  <div class="account-details" *ngIf="profile as current">
+    <div><span>Correo</span><strong>{{ current.email || '—' }}</strong></div>
+    <div><span>Carné</span><strong>{{ current.carnet || '—' }}</strong></div>
+  </div>
+
+  <form class="profile-form" #formRef="ngForm" (ngSubmit)="save(formRef)" novalidate>
+    <div class="field" [class.field-invalid]="nombre.invalid && (nombre.touched || nombre.dirty)">
+      <ion-item>
+        <ion-input label="Nombre completo" labelPlacement="stacked" name="nombre" [(ngModel)]="form.nombre" #nombre="ngModel" required minlength="2" autocomplete="name"></ion-input>
+      </ion-item>
+      <ion-note color="danger" *ngIf="nombre.invalid && (nombre.touched || nombre.dirty)">Ingresa tu nombre completo.</ion-note>
+    </div>
+
+    <div class="field" [class.field-invalid]="telefono.invalid && (telefono.touched || telefono.dirty)">
+      <ion-item>
+        <ion-input label="Teléfono" labelPlacement="stacked" type="tel" name="telefono" [(ngModel)]="form.telefono" #telefono="ngModel" required autocomplete="tel"></ion-input>
+      </ion-item>
+      <ion-note color="danger" *ngIf="telefono.invalid && (telefono.touched || telefono.dirty)">El teléfono es obligatorio.</ion-note>
+    </div>
+
+    <div class="field" [class.field-invalid]="cargo.invalid && (cargo.touched || cargo.dirty)">
+      <ion-item>
+        <ion-input label="Cargo" labelPlacement="stacked" name="cargo" [(ngModel)]="form.cargo" #cargo="ngModel" required></ion-input>
+      </ion-item>
+      <ion-note color="danger" *ngIf="cargo.invalid && (cargo.touched || cargo.dirty)">El cargo es obligatorio.</ion-note>
+    </div>
+
+    <div class="field" [class.field-invalid]="zona.invalid && (zona.touched || zona.dirty)">
+      <ion-item>
+        <ion-input label="Zona asignada" labelPlacement="stacked" name="zona" [(ngModel)]="form.zona" #zona="ngModel" required></ion-input>
+      </ion-item>
+      <ion-note color="danger" *ngIf="zona.invalid && (zona.touched || zona.dirty)">La zona asignada es obligatoria.</ion-note>
+    </div>
+
+    <ion-button class="save-button" expand="block" type="submit" [disabled]="formRef.invalid || busy()">
+      <ion-spinner *ngIf="busy() && operation === 'saving'" name="crescent" slot="start" aria-hidden="true"></ion-spinner>
+      {{ busy() && operation === 'saving' ? 'Guardando…' : 'Guardar cambios' }}
+    </ion-button>
+  </form>
+
+  <ion-button class="logout-button" expand="block" fill="clear" color="danger" (click)="logout()" [disabled]="busy()">
+    Cerrar sesión
+  </ion-button>
+
+  <div class="operation-status" *ngIf="busy()" role="status" aria-live="polite">
+    <ion-spinner name="crescent" aria-hidden="true"></ion-spinner>
+    <span>{{ operation === 'loading' ? 'Cargando perfil…' : 'Guardando perfil…' }}</span>
+  </div>
+</ion-content>

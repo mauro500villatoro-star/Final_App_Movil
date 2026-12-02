@@ -74,3 +74,21 @@ Thumbs.db
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Dependencias
+node_modules/
+android/.gradle/
+
+# Variables y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+.DS_Store
+
+# Compilaciones
+www/
+dist/
+android/app/build/

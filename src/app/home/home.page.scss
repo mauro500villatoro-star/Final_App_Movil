@@ -1,27 +1,25 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
-}
-
-#container a {
-  text-decoration: none;
-}
+﻿ion-content { --background: #f5f4ef; --color: #1f2b25; }
+ion-toolbar { --background: #254d3d; --color: #fff; }
+ion-title { color: #fff; font-weight: 700; }
+ion-title span { color: #f2bd91; }
+.welcome { display: flex; align-items: center; justify-content: space-between; padding: 24px 20px 8px; }
+.welcome small { color: #52635a; font-weight: 650; letter-spacing: 1px; }
+.welcome h1 { margin: 6px 0; color: #1f392d; font-size: 24px; font-weight: 750; }
+.welcome ion-chip { --background: #e9e5d8; --color: #254d3d; font-weight: 700; }
+ion-searchbar { --background: #fff; --color: #17251e; --placeholder-color: #586a61; --icon-color: #52635a; --clear-button-color: #52635a; --border-radius: 12px; padding-inline: 16px; }
+ion-segment { --background: #e8ebe5; margin: 8px auto; max-width: 480px; border-radius: 12px; }
+ion-segment-button { --color: #43554b; --color-checked: #1f392d; --indicator-color: #fff; --indicator-box-shadow: 0 1px 4px #17251e24; font-weight: 650; }
+ion-list { background: transparent; }
+ion-card { --background: #fff; --color: #1f2b25; border: 1px solid #e0e5df; border-radius: 16px; margin: 12px 16px; box-shadow: 0 4px 18px #172b1e12; }
+ion-card-content { color: #1f2b25; }
+.row { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.row small { color: #52635a; font-weight: 650; }
+.row h2 { margin: 8px 0; color: #233d32; font-size: 18px; }
+.row p, ion-card-content > p { color: #48564f; }
+.thumb { width: 64px; height: 64px; flex: 0 0 64px; object-fit: cover; border-radius: 10px; }
+.empty { margin: 18vh 24px; color: #48564f; text-align: center; }
+.empty h2 { color: #254d3d; }
+.loading-state, .load-error { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 20px 16px; color: #334b3e; }
+.load-error { display: block; padding: 16px; border: 1px solid #d9b6a6; border-radius: 12px; background: #fff; color: #592b1c; }
+.load-error h2 { margin-top: 0; color: #7a351e; }
+ion-fab-button { --background: #254d3d; --background-activated: #193c2e; --color: #fff; }

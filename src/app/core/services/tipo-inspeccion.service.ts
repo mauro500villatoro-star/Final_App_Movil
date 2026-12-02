@@ -1,0 +1,2 @@
+import { Injectable, inject } from '@angular/core'; import { HttpClient } from '@angular/common/http'; import { firstValueFrom } from 'rxjs'; import { environment } from '../../../environments/environment'; import { TipoInspeccion } from '../models/api.models';
+@Injectable({providedIn:'root'}) export class TipoInspeccionService { private http=inject(HttpClient); getAll():Promise<TipoInspeccion[]>{return firstValueFrom(this.http.get<TipoInspeccion[]>(`${environment.apiBaseUrl}/tipos-inspeccion`));} }

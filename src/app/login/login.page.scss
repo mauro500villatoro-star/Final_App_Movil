@@ -1,0 +1,137 @@
+﻿:host {
+  display: block;
+}
+
+.login-content {
+  --background: #f5f4ef;
+  color: #1f2b25;
+}
+
+.login-shell {
+  box-sizing: border-box;
+  width: min(100%, 494px);
+  margin: 0 auto;
+  padding: max(9vh, 36px) 32px 32px;
+}
+
+.mark {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 18px;
+  background: #c05a35;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.eyebrow {
+  margin: 36px 0 0;
+  color: #8f432a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 {
+  margin: 8px 0;
+  color: #1f2b25;
+  font-size: 38px;
+}
+
+h1 span {
+  color: #a94727;
+}
+
+.lead {
+  margin: 0 0 30px;
+  color: #4e5d55;
+}
+
+.login-form .field {
+  margin: 0 0 20px;
+}
+
+.field-label {
+  display: block;
+  margin: 0 0 8px 2px;
+  color: #263d32;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.login-input {
+  --background: #fff;
+  --color: #17251e;
+  --placeholder-color: #586a61;
+  --placeholder-opacity: 1;
+  --border-color: #84958c;
+  --border-radius: 12px;
+  --border-style: solid;
+  --border-width: 1px;
+  --highlight-color-focused: #a94727;
+  --highlight-color-invalid: #b42318;
+
+  color: #17251e;
+}
+
+.login-input::part(native) {
+  color: #17251e;
+}
+
+:host ::ng-deep .login-form .login-input input.native-input {
+  caret-color: #a94727;
+}
+
+.field:focus-within .login-input {
+  --border-color: #a94727;
+  --border-width: 2px;
+}
+
+.field-invalid .login-input {
+  --border-color: #b42318;
+}
+
+.field-invalid:focus-within .login-input {
+  --border-width: 2px;
+}
+
+.field-error {
+  display: block;
+  margin: 6px 2px 0;
+  color: #a51f18;
+  font-size: 13px;
+}
+
+.login-form ion-button {
+  --background: #254d3d;
+  --background-activated: #193c2e;
+  --border-radius: 12px;
+  height: 50px;
+  margin-top: 26px;
+}
+
+.login-form ion-spinner {
+  width: 18px;
+  height: 18px;
+  margin-inline-end: 8px;
+  color: #fff;
+}
+
+.foot {
+  margin-top: 28px;
+  color: #4e5d55;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-height: 650px) {
+  .login-shell {
+    padding-top: 20px;
+  }
+
+  .eyebrow {
+    margin-top: 20px;
+  }
+}

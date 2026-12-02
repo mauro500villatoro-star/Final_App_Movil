@@ -1,0 +1,59 @@
+﻿<ion-content class="login-content">
+  <main class="login-shell">
+    <div class="mark" aria-hidden="true">I</div>
+    <p class="eyebrow">INSPECCIÓN DE CAMPO</p>
+    <h1>Inspecta<span>App</span></h1>
+    <p class="lead">Tu jornada, bajo control.</p>
+
+    <form class="login-form" #form="ngForm" (ngSubmit)="submit()" novalidate>
+      <div class="field" [class.field-invalid]="email.invalid && (email.touched || email.dirty)">
+        <label class="field-label" for="login-email">Correo electrónico</label>
+        <ion-input
+          class="login-input"
+          id="login-email"
+          aria-label="Correo electrónico"
+          fill="outline"
+          type="email"
+          name="correo"
+          placeholder="nombre@empresa.com"
+          [(ngModel)]="correo"
+          #email="ngModel"
+          required
+          email
+          autocomplete="username"
+          inputmode="email"
+        ></ion-input>
+        <ion-note class="field-error" color="danger" *ngIf="email.invalid && (email.touched || email.dirty)" aria-live="polite">
+          {{ email.errors?.['required'] ? 'El correo es obligatorio.' : 'Ingresa un correo válido.' }}
+        </ion-note>
+      </div>
+
+      <div class="field" [class.field-invalid]="password.invalid && (password.touched || password.dirty)">
+        <label class="field-label" for="login-password">Contraseña</label>
+        <ion-input
+          class="login-input"
+          id="login-password"
+          aria-label="Contraseña"
+          fill="outline"
+          type="password"
+          name="contrasena"
+          placeholder="Ingresa tu contraseña"
+          [(ngModel)]="contrasena"
+          #password="ngModel"
+          required
+          autocomplete="current-password"
+        ></ion-input>
+        <ion-note class="field-error" color="danger" *ngIf="password.invalid && (password.touched || password.dirty)" aria-live="polite">
+          La contraseña es obligatoria.
+        </ion-note>
+      </div>
+
+      <ion-button expand="block" type="submit" [disabled]="form.invalid || busy">
+        <ion-spinner *ngIf="busy" name="crescent" slot="start" aria-hidden="true"></ion-spinner>
+        {{ busy ? 'Ingresando…' : 'Ingresar' }}
+      </ion-button>
+    </form>
+
+    <p class="foot">Operación segura · Carné 202404932</p>
+  </main>
+</ion-content>

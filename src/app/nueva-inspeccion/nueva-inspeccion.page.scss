@@ -1,0 +1,24 @@
+﻿ion-content { --background: #f5f4ef; --color: #1f2b25; }
+ion-toolbar { --background: #254d3d; --color: #fff; }
+ion-item { --background: #fff; --color: #1f2b25; --border-color: #bcc7c0; --highlight-color-focused: #a94727; --highlight-color-invalid: #b42318; --border-radius: 12px; --inner-padding-end: 12px; margin: 10px 0; border: 1px solid #bcc7c0; border-radius: 12px; }
+ion-item:focus-within { border-color: #a94727; box-shadow: 0 0 0 1px #a94727; }
+ion-item ion-input, ion-item ion-select, ion-item ion-textarea { --background: #fff; --color: #17251e; --placeholder-color: #586a61; --placeholder-opacity: 1; }
+ion-label, ion-radio-group { color: #243d31; }
+ion-radio-group { display: block; padding: 8px 12px; margin: 14px 0; border: 1px solid #d6ded8; border-radius: 12px; background: #fff; }
+ion-radio-group ion-item { --background: #fff; --color: #1f2b25; border: 0; margin: 0; }
+ion-radio { --color: #53675b; --color-checked: #254d3d; }
+ion-radio::part(label) { color: #17251e; opacity: 1; }
+ion-toggle { --track-background: #cbd4cd; --track-background-checked: #46745d; --handle-background: #fff; --handle-background-checked: #fff; color: #1f2b25; }
+ion-datetime { --background: #fff; --background-rgb: 255,255,255; --title-color: #1f2b25; --wheel-highlight-background: #e8eee8; --wheel-fade-background-rgb: 255,255,255; color: #1f2b25; }
+ion-datetime-button { --background: #fff; --color: #254d3d; border: 1px solid #bcc7c0; border-radius: 10px; }
+ion-note { display: block; padding: 4px 8px; color: #a51f18; }
+.photos { padding: 16px 4px; color: #1f2b25; }
+.photo-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.photos h2 { color: #254d3d; font-size: 18px; }
+.thumbs { display: flex; gap: 8px; overflow: auto; }
+.thumbs > div { display: flex; flex-direction: column; align-items: center; }
+.thumbs img { width: 86px; height: 86px; object-fit: cover; border-radius: 12px; }
+ion-datetime { display: block; margin: 0 auto; max-width: 360px; }
+ion-button { --color: #254d3d; }
+ion-button[fill='outline'] { --border-color: #254d3d; --color: #254d3d; }
+ion-button[expand='block'] { --background: #254d3d; --background-activated: #193c2e; --color: #fff; --border-radius: 12px; min-height: 48px; margin-top: 16px; }

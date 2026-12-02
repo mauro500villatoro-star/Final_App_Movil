@@ -35,3 +35,33 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+@import './theme/variables.scss';
+
+body { --ion-background-color: #f5f4ef; color: #1f2b25; }
+ion-toolbar { --background: #254d3d; --color: #fff; }
+ion-item { --border-color: #e8e8e1; }
+
+/* Ionic alert overlays render outside page components; keep this selector scoped
+   to the inspection type picker instead of changing every alert in the app. */
+.inspection-type-alert,
+.inspection-severity-alert,
+.delete-inspection-alert {
+  --background: #fff !important;
+  --ion-background-color: #fff !important;
+  --ion-overlay-background-color: #fff !important;
+  --color: #17251e !important;
+  --ion-text-color: #17251e !important;
+  --ion-text-color-rgb: 23, 37, 30 !important;
+  --ion-color-primary: #254d3d !important;
+  --ion-color-primary-rgb: 37, 77, 61 !important;
+  --ion-color-primary-contrast: #fff !important;
+  --ion-color-danger: #a32e2a !important;
+  --ion-color-danger-contrast: #fff !important;
+  --ion-color-step-150: #e8eee8 !important;
+  --ion-color-step-250: #ccd6cf !important;
+  --ion-color-step-550: #52635a !important;
+  --ion-color-step-600: #52635a !important;
+  --ion-color-step-700: #42564a !important;
+  --ion-color-step-850: #233d32 !important;
+  --button-color: #254d3d !important;
+}
